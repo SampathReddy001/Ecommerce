@@ -1,0 +1,13 @@
+notepad backend\.dockerignore
+```
+
+Paste this:
+```
+node_modules
+.env
+.env.local
+*.log
+.git
+Dockerfile
+.dockerignore
+README.md

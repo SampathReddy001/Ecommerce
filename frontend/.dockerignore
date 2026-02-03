@@ -1,0 +1,36 @@
+notepad frontend\.dockerignore
+```
+
+Paste this:
+```
+node_modules
+build
+.env
+.env.local
+*.log
+.git
+Dockerfile
+.dockerignore
+README.md
+```
+
+Save and close.
+
+---
+
+## Your Folder Structure Should Look Like This
+```
+ecommerce-platform/
+├── docker-compose.yml       ← Created
+├── backend/
+│   ├── Dockerfile           ← Created
+│   ├── .dockerignore        ← Created
+│   ├── server.js
+│   ├── package.json
+│   └── ... other files
+└── frontend/
+    ├── Dockerfile           ← Created
+    ├── .dockerignore        ← Created
+    ├── nginx.conf           ← Created
+    ├── package.json
+    └── ... other files

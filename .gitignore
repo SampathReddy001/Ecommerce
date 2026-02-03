@@ -1,0 +1,26 @@
+cd /path/to/my-app
+touch .gitignore
+```
+
+Add these contents to cover both frontend and backend:
+```
+# Environment variables
+.env
+frontend/.env
+backend/.env
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python (if applicable)
+__pycache__/
+venv/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
